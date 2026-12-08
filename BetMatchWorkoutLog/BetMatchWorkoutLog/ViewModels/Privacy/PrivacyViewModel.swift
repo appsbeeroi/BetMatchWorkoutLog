@@ -11,7 +11,7 @@ final class PrivacyViewModel: ObservableObject {
     @Published private(set) var backToken = 0
     @Published private(set) var shouldClose = false
 
-    let url = URL(string: "https://google.com")!
+    let url = URL(string: "https://ikakiertn.com/privacy/policy")!
 
     var title: String {
         pageTitle.isEmpty ? "Privacy Policy" : pageTitle
